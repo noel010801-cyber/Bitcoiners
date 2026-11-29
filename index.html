@@ -884,11 +884,11 @@ footer a{color:var(--gold);text-decoration:none;}
    DATOS -- curados a mano desde el Excel de investigacion. Corte: 22-jun-2026.
    ===================================================================== */
 const PRECIOS_RESPALDO = { mstr: 81.62, mara: 5.59, xxi: 4.42, djt: 3.96, strc: 98.9, strf: 98.01, strk: 61.53, strd: 63.5, asst: 15.59, sata: 92.0 };
-const PRECIOS_RESPALDO_FECHA = { mstr:"28-nov-2026 (automatico)", mara:"28-nov-2026 (automatico)", xxi:"28-nov-2026 (automatico)", djt:"28-nov-2026 (automatico)", strc:"28-nov-2026 (automatico)", strf:"28-nov-2026 (automatico)", strk:"28-nov-2026 (automatico)", strd:"28-nov-2026 (automatico)", asst:"28-nov-2026 (automatico)", sata:"28-nov-2026 (automatico)" };
+const PRECIOS_RESPALDO_FECHA = { mstr:"29-nov-2026 (automatico)", mara:"29-nov-2026 (automatico)", xxi:"29-nov-2026 (automatico)", djt:"29-nov-2026 (automatico)", strc:"29-nov-2026 (automatico)", strf:"29-nov-2026 (automatico)", strk:"29-nov-2026 (automatico)", strd:"29-nov-2026 (automatico)", asst:"29-nov-2026 (automatico)", sata:"29-nov-2026 (automatico)" };
 const PRECIOS_PCT_RESPALDO = {mstr:0.0208, mara:0.0314, xxi:-0.0221, djt:0.0849, strc:0.0098, strf:0.0067, strk:0.0105, strd:0.0224, asst:0.0428, sata:0.0159};
 const FLOWS_RESPALDO = {};
 const PRECIOS_RESPALDO_ESTIMADO = {}; // ya no hay estimados a la par -- todos son cotizaciones reales investigadas, ver PRECIOS_RESPALDO_FECHA
-const BETAS = { mstr: 1.7529, mara: 1.2497, xxi: 1.4066, djt: 0.744, asst: 1.7669, strc: 0.2837 };
+const BETAS = { mstr: 1.7535, mara: 1.2501, xxi: 1.4066, djt: 0.7446, asst: 1.7668, strc: 0.2837 };
 const BTC_FALLBACK = 65000;
 
 /* =====================================================================
@@ -1485,7 +1485,7 @@ function renderBetaLive(){
     box.innerHTML = `<p style="font-size:13px;color:var(--text-soft);">Esperando la variación de 24hs de BTC en vivo para poder calcular esto…</p>`;
     return;
   }
-  const R2_RESPALDO = {mstr:0.6454, mara:0.2866, xxi:0.615, djt:0.1351, asst:0.5771, strc:0.1452};
+  const R2_RESPALDO = {mstr:0.6506, mara:0.2873, xxi:0.615, djt:0.1364, asst:0.5771, strc:0.1453};
   window.ANALISIS_LIVE = window.ANALISIS_LIVE || {};
   const empresas = [
     {nombre:"Strategy", key:"mstr"}, {nombre:"MARA Holdings", key:"mara"},
