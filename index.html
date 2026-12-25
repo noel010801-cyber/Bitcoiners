@@ -883,12 +883,12 @@ footer a{color:var(--gold);text-decoration:none;}
 /* =====================================================================
    DATOS -- curados a mano desde el Excel de investigacion. Corte: 22-jun-2026.
    ===================================================================== */
-const PRECIOS_RESPALDO = { mstr: 64.85, mara: 4.83, xxi: 4.43, djt: 2.13, strc: 98.99, strf: 95.27, strk: 65.56, strd: 67.32, asst: 12.23, sata: 82.65 };
-const PRECIOS_RESPALDO_FECHA = { mstr:"24-dec-2026 (automatico)", mara:"24-dec-2026 (automatico)", xxi:"24-dec-2026 (automatico)", djt:"24-dec-2026 (automatico)", strc:"24-dec-2026 (automatico)", strf:"24-dec-2026 (automatico)", strk:"24-dec-2026 (automatico)", strd:"24-dec-2026 (automatico)", asst:"24-dec-2026 (automatico)", sata:"24-dec-2026 (automatico)" };
-const PRECIOS_PCT_RESPALDO = {mstr:0.0562, mara:0.0136, xxi:0.0242, djt:0.0025, strc:0.0054, strf:0.0113, strk:0.0308, strd:0.0296, asst:0.0807, sata:0.0353};
+const PRECIOS_RESPALDO = { mstr: 65.9, mara: 4.9, xxi: 4.47, djt: 2.07, strc: 98.76, strf: 95.13, strk: 65.57, strd: 66.98, asst: 12.15, sata: 82.95 };
+const PRECIOS_RESPALDO_FECHA = { mstr:"25-dec-2026 (automatico)", mara:"25-dec-2026 (automatico)", xxi:"25-dec-2026 (automatico)", djt:"25-dec-2026 (automatico)", strc:"25-dec-2026 (automatico)", strf:"25-dec-2026 (automatico)", strk:"25-dec-2026 (automatico)", strd:"25-dec-2026 (automatico)", asst:"25-dec-2026 (automatico)", sata:"25-dec-2026 (automatico)" };
+const PRECIOS_PCT_RESPALDO = {mstr:0.0731, mara:0.0273, xxi:0.0323, djt:-0.0236, strc:0.0046, strf:0.0098, strk:0.031, strd:0.0243, asst:0.0733, sata:0.0396};
 const FLOWS_RESPALDO = {};
 const PRECIOS_RESPALDO_ESTIMADO = {}; // ya no hay estimados a la par -- todos son cotizaciones reales investigadas, ver PRECIOS_RESPALDO_FECHA
-const BETAS = { mstr: 1.4312, mara: 1.0833, xxi: 1.118, djt: 0.531, asst: 1.5702, strc: 0.3283 };
+const BETAS = { mstr: 1.4299, mara: 1.0952, xxi: 1.1215, djt: 0.5142, asst: 1.5587, strc: 0.3186 };
 const BTC_FALLBACK = 65000;
 
 /* =====================================================================
@@ -1485,7 +1485,7 @@ function renderBetaLive(){
     box.innerHTML = `<p style="font-size:13px;color:var(--text-soft);">Esperando la variación de 24hs de BTC en vivo para poder calcular esto…</p>`;
     return;
   }
-  const R2_RESPALDO = {mstr:0.595, mara:0.2801, xxi:0.4555, djt:0.0843, asst:0.565, strc:0.2534};
+  const R2_RESPALDO = {mstr:0.5997, mara:0.284, xxi:0.4567, djt:0.0791, asst:0.5643, strc:0.2604};
   window.ANALISIS_LIVE = window.ANALISIS_LIVE || {};
   const empresas = [
     {nombre:"Strategy", key:"mstr"}, {nombre:"MARA Holdings", key:"mara"},
